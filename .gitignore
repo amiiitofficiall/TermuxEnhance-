@@ -1,0 +1,46 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+output-metadata.json
+
+# Binaries & Large Archives (upload APKs via GitHub Releases, not git history)
+*.apk
+*.aab
+*.dex
+*.so
+
+# Signing Keys & Secrets — NEVER COMMIT
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+key.properties
+signing.properties
+.env
+.env.*
+!.env.example
+secrets.json
+google-services.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Logs & Temp
+*.log
+*.tmp
+*.swp
+*~

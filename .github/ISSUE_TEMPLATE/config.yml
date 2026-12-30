@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions (Questions & Ideas)
+    url: https://github.com/amiiitofficiall/TermuxEnhance-/discussions
+    about: Ask usage questions, share device tips, or discuss roadmap ideas before opening an issue.
+  - name: Releases & SHA-256 Checksums
+    url: https://github.com/amiiitofficiall/TermuxEnhance-/releases/latest
+    about: Download the latest verified ARM64 APK and check known installation notes.
+  - name: Troubleshooting Guide
+    url: https://github.com/amiiitofficiall/TermuxEnhance-/blob/main/docs/TROUBLESHOOTING.md
+    about: Check common fixes for signature conflicts, Python setup, and Shizuku (rish).

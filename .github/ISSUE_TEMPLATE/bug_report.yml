@@ -1,0 +1,78 @@
+name: Bug Report
+description: Report a crash, broken script, or unexpected behavior in Termux Enhance.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Termux Enhance**! Please check the [Troubleshooting Guide](https://github.com/amiiitofficiall/TermuxEnhance-/blob/main/docs/TROUBLESHOOTING.md) first and never paste passwords, tokens, or private keys here.
+  - type: input
+    id: version
+    attributes:
+      label: Release Version / APK Tag
+      description: Which release are you using? (e.g., v1.0)
+      placeholder: v1.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device Model & Android Version
+      placeholder: "e.g., Poco X6 Pro, Android 15 (HyperOS 2), arm64-v8a"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - App / Terminal UI
+        - Bundled Python 3.14.11 / .deb installer
+        - smart-pip / Python wheels
+        - termux-fast-net / APT / DNS
+        - termux-mega-libs
+        - termux-shizuku / rish
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: shizuku
+    attributes:
+      label: Is Shizuku running?
+      options:
+        - Not using Shizuku for this action
+        - Yes (Wireless debugging)
+        - Yes (Root)
+        - No / Stopped
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Termux Enhance
+        2. Run command `...`
+        3. Observe error `...`
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Output / Logs (remove any secrets first)
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submit Checks
+      options:
+        - label: I searched existing issues and Discussions for duplicates.
+          required: true
+        - label: I verified my APK SHA-256 checksum matches the official release.
+          required: false

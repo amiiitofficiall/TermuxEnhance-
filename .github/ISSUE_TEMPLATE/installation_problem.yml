@@ -1,0 +1,52 @@
+name: Installation Problem
+description: Get help installing Termux_1.0.apk (signature conflicts, ABI errors, parse errors).
+title: "[Install]: "
+labels: ["installation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Most install failures come from an existing `com.termux` app with a different signature, a 32-bit CPU, or an incomplete download. Please check [docs/TROUBLESHOOTING.md](https://github.com/amiiitofficiall/TermuxEnhance-/blob/main/docs/TROUBLESHOOTING.md) first!
+  - type: dropdown
+    id: error_type
+    attributes:
+      label: Error Message
+      options:
+        - App not installed / Package conflicts with an existing package
+        - There was a problem parsing the package
+        - App not compatible with your phone (ABI / 32-bit)
+        - Play Protect warning / Blocked by system
+        - Fails after install (bootstrap / Python setup)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, CPU Architecture & Android Version
+      placeholder: "e.g., Redmi Note 12, arm64-v8a, Android 14"
+    validations:
+      required: true
+  - type: dropdown
+    id: existing_termux
+    attributes:
+      label: Do you currently have Termux installed (F-Droid / GitHub / Play Store)?
+      options:
+        - Yes
+        - No
+        - Previously installed (uninstalled now)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: sha256
+    attributes:
+      label: Downloaded APK SHA-256 (optional)
+      placeholder: "Output of: sha256sum Termux_1.0.apk"
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional Details
+      placeholder: "Share the exact error message or steps you already tried."
+    validations:
+      required: true

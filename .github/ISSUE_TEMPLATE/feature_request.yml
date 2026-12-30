@@ -1,0 +1,45 @@
+name: Feature Request
+description: Propose a new script, bundled library, UI improvement, or workflow enhancement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Great ideas drive open-source forward! Keep requests practical for Android ARM64 devices and explain the problem they solve.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      placeholder: "Describe the friction or missing workflow..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      placeholder: "Describe the feature, command, bundled wheel, or UX improvement..."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      placeholder: "Any workarounds or existing Termux tools you tried?"
+  - type: dropdown
+    id: impact
+    attributes:
+      label: APK Size / Permission Tradeoff
+      description: Does this feature increase APK size or require new Android permissions?
+      options:
+        - Minimal size / no new permissions
+        - Adds bundled packages/wheels (increases APK size)
+        - Requires new Android/Shizuku permission
+        - Not sure
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I would be willing to help test or submit a PR for this feature.
+          required: false
